@@ -36,6 +36,7 @@ python atom_visualiser.py
   - Scrollable list of elements.
   - A search box `"Search element..."` at the top:
     - Start typing the element name (e.g. `iron`, `carbon`).
+    - Or search by number (e.g. `65` will bring up `terbium`)
     - The list filters as you type.
 
 - **Atom view (centre)**  
